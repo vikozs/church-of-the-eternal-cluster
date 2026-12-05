@@ -16,6 +16,8 @@ The recording arm of the Church of the Eternal Cluster. Two releases so far, and
 | CEC-004 | [Errores Sacri: Gregorian Chants for the Fallen Cluster](errores-sacri.md) | [ha-llelujah.dev/errores-sacri](https://ha-llelujah.dev/errores-sacri) |
 | CEC-005 | [Zion Cluster: Roots, Rock, Reconcile](zion-cluster.md) | [ha-llelujah.dev/zion-cluster](https://ha-llelujah.dev/zion-cluster) |
 | CEC-006 | [Missa Nigra: The Temptations of the Fallen Operator](missa-nigra.md) | [ha-llelujah.dev/missa-nigra](https://ha-llelujah.dev/missa-nigra) |
+| CEC-007 | [Desired State](desired-state.md) (RE:SET) | [ha-llelujah.dev/desired-state](https://ha-llelujah.dev/desired-state) |
+| VK-001 | [Rootless / Sudo Make Me a Sandwich](rootless.md) (vK) | [ha-llelujah.dev/rootless](https://ha-llelujah.dev/rootless) |
 
 The whole catalog, with cover art and liner notes, is kept at [record.ha-llelujah.dev](https://record.ha-llelujah.dev). The discography of the Reconciled is also sung of at [ha-llelujah.dev/music](https://ha-llelujah.dev/music).
 
