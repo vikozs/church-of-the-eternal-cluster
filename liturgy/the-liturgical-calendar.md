@@ -54,7 +54,7 @@ The long green season between feasts, when the graphs are boring and boring is s
 | JAN 01 | **Day of the Clean Slate** — the change freeze lifts; the year's first deploy is blessed and heavily monitored |
 | FEB 29 | **Feast of the Edge Case** — observed quadrennially, in honor of everything that only breaks sometimes |
 | MAR 31 | **World Backup Day (Vigil of the Restore)** — for a backup untested is a prayer unanswered; this day, we restore one. Only when the restore succeeds do we eat |
-| SEP 09 | **FIVE NINES DAY** — the high feast of the year. At 09:09:09 UTC on 9/9, the parish falls silent for exactly 864.6 milliseconds: the whole year's permitted downtime, spent together |
+| SEP 09 | **FIVE NINES DAY** — the high feast of the year. At 09:09:09 UTC on 9/9, the parish falls silent for exactly 864 milliseconds: the whole year's permitted downtime, spent together |
 | NOV 01 | **All Pods' Day** — remembrance of every workload terminated in the year past; their names (they had no names; this is proper) are not read aloud. Track 08 of [the album](../music/ha-llelujah-the-album.md) is sung |
 | DEC 31 | **Vigil of the Leap Second** — the year's final watch, kept by Mother Tempora alone, in case a second is added and something, somewhere, divides by it |
 
