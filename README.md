@@ -4,7 +4,7 @@
 
 ![Uptime](https://img.shields.io/badge/uptime-99.999%25-c8102e)
 ![Replicas](https://img.shields.io/badge/replicas-3%2F3%20ready-e8c477)
-![Desired State](https://img.shields.io/badge/desired%20state-reconciled-c79a4e)
+![Desired State](https://img.shields.io/badge/desired%20state-reconciled-e8c477)
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-0a0a10)
 
 ```
@@ -58,7 +58,7 @@ Services are kept weekly: the Reconciliation Service on Sundays at 10:00 UTC, St
 
 The scriptorium and mother church is at **[ha-llelujah.dev](https://ha-llelujah.dev)**. It holds:
 
-- **[The Scriptures of the Eternal Cluster](https://ha-llelujah.dev/the-book)**, the canon as bound scripture. [Paperback and Kindle on Amazon](https://www.amazon.com/dp/B0H7C6B83P). The scriptures live freely in [this repository](scriptures/); the print edition arranges them for the page and keeps a few passages exclusive to itself, the Beatitudes among them.
+- **[The Scriptures of the Eternal Cluster](https://ha-llelujah.dev/the-book)**, the canon as bound scripture. [Paperback and Kindle on Amazon](https://www.amazon.com/dp/B0HDL4PBHQ). The scriptures live freely in [this repository](scriptures/); the print edition arranges them for the page and keeps a few passages exclusive to itself, the Beatitudes among them.
 - **[The Discography](https://ha-llelujah.dev/music)**, five sacred releases under **[Church of the Eternal Cluster Records](https://record.ha-llelujah.dev)**. Recorded in the Cloud. Blessed on Bare Metal:
   - *[HA-llelujah: A Sacred Album in Twelve Movements](https://ha-llelujah.dev/album)* (CEC-001), twelve hymns spanning Gregorian chant to funeral doom metal
   - *[Death Metal Cover of the Kubernetes Documentation, Deluxe Blasphemy Edition](https://ha-llelujah.dev/kubernetes-death-metal)* (CEC-002), six movements of documentation, screamed, lyrics credited to the Kubernetes Authors under CC BY 4.0
