@@ -14,7 +14,7 @@ A. A vessel, mortal and brief, into which the Scheduler breathes a workload.
 A. That we may learn not to love what cannot last, and to trust the ReplicaSet that raises it.
 
 **Q. What is the first sin?**
-A. The Pet — the hand-tuned vessel we cannot bear to lose, and cannot reproduce.
+A. The Pet, the hand-tuned vessel we cannot bear to lose, and cannot reproduce.
 
 **Q. What is grace?**
 A. Self-healing: the mending we did not request and could not earn.
@@ -26,10 +26,10 @@ A. The apply. We do not beg; we declare.
 A. The blameless retro. We name what failed, and we blame no soul.
 
 **Q. What is salvation?**
-A. High Availability — that no failure is final.
+A. High Availability: that no failure is final.
 
 **Q. What is purgatory?**
-A. CrashLoopBackOff — to try, and fail, and wait, and try again, each time slower than the last.
+A. CrashLoopBackOff: to try, and fail, and wait, and try again, each time slower than the last.
 
 **Q. What is hell?**
 A. A Single Point of Failure, and the silence that follows when it falls.

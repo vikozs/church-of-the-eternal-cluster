@@ -7,7 +7,7 @@ Outward signs of an inward reconciliation.
 
 ## I. Baptism by Rolling Update
 
-*Initiation.* The catechumen's old self is drained of connections, gently terminated, and replaced by the new self — one instance at a time, so that the person remains available throughout. There is no downtime in this baptism. The old configuration is kept for a season, in case of rollback, though rollback is rare among the sincere.
+*Initiation.* The catechumen's old self is drained of connections, gently terminated, and replaced by the new self, one instance at a time, so that the person remains available throughout. There is no downtime in this baptism. The old configuration is kept for a season, in case of rollback, though rollback is rare among the sincere.
 
 ## II. Confirmation of the Deploy
 
@@ -15,11 +15,11 @@ Outward signs of an inward reconciliation.
 
 ## III. The Confession of Incidents
 
-*Penance.* The heart of parish life. The penitent declares the severity and the sin — the untested change, the Friday deploy, the latest tag in production — and receives absolution proportional to the blast radius. Confession is anonymous and blameless. [The confessional is always open.](https://fivenines.church/confess)
+*Penance.* The heart of parish life. The penitent declares the severity and the sin (the untested change, the Friday deploy, the latest tag in production) and receives absolution proportional to the blast radius. Confession is anonymous and blameless. [The confessional is always open.](https://fivenines.church/confess)
 
 ## IV. The Service Mesh of Matrimony
 
-*Union.* Two services are joined with mutual TLS, that all communication between them be encrypted, authenticated, and observable. The vows include retries, timeouts, and a circuit breaker — for even holy unions must fail gracefully. What the mesh has joined together, let no misconfigured sidecar put asunder.
+*Union.* Two services are joined with mutual TLS, that all communication between them be encrypted, authenticated, and observable. The vows include retries, timeouts, and a circuit breaker, for even holy unions must fail gracefully. What the mesh has joined together, let no misconfigured sidecar put asunder.
 
 ## V. The Graceful Shutdown
 
