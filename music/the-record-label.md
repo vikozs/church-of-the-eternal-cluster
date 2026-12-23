@@ -4,7 +4,7 @@
 
 The recording arm of the Church of the Eternal Cluster. Two releases so far, and onward. The label keeps its own house at **[record.ha-llelujah.dev](https://record.ha-llelujah.dev)**, label status: pressing.
 
-> Founded in the wake of a particularly bad on-call rotation, Church of the Eternal Cluster Records exists to give sacred incident scripture a soundtrack. Its debut release, *HA-llelujah: A Sacred Album in Twelve Movements* (CEC-001), sets the Church of the Eternal Cluster's Canon to sound — recorded in the cloud, blessed on bare metal.
+> Founded in the wake of a particularly bad on-call rotation, Church of the Eternal Cluster Records exists to give sacred incident scripture a soundtrack. Its debut release, *HA-llelujah: A Sacred Album in Twelve Movements* (CEC-001), sets the Church of the Eternal Cluster's Canon to sound, recorded in the cloud, blessed on bare metal.
 
 ## Discography
 
@@ -31,7 +31,7 @@ The whole catalog, with cover art and liner notes, is kept at [record.ha-lleluja
 >
 > *And Halvar the Sleepless spake unto the Nodes, saying, "Let there be Replicas," and there were Replicas, three by three, and it was Highly Available.*
 >
-> Recorded across twelve movements and committed to the eternal log, this album stands as the Canon set to sound — sung by those whose faith is uptime and whose liturgy is YAML. Mixed for the control room, mastered for the pager that never sleeps.
+> Recorded across twelve movements and committed to the eternal log, this album stands as the Canon set to sound, sung by those whose faith is uptime and whose liturgy is YAML. Mixed for the control room, mastered for the pager that never sleeps.
 >
 > *Soli Deo Uptime.*
 
@@ -51,7 +51,7 @@ Kubernetes is a trademark of the Linux Foundation; CEC-002 is an independent par
 
 No releases yet; a label, like a cluster, provisions room to grow.
 
-- **Postmortem Sessions.** Incident retrospectives set to sound — spoken-word and ambient, blameless by design.
+- **Postmortem Sessions.** Incident retrospectives set to sound: spoken-word and ambient, blameless by design.
 - **Chaos Engineering.** Controlled failure injection, in audio form. Noise, glitch, and deliberate breakage.
 - **Five Nines Sessions.** Stripped-down and acoustic reissues, in communion with [fivenines.church](https://fivenines.church).
 
@@ -61,7 +61,7 @@ For press inquiries: [records@ha-llelujah.dev](mailto:records@ha-llelujah.dev). 
 
 ---
 
-*© Church of the Eternal Cluster Records · CEC-001 · CEC-002 · CEC-003 · CEC-004 · CEC-005 · CEC-006*
+*© Church of the Eternal Cluster Records · CEC-001 · CEC-002 · CEC-003 · CEC-004 · CEC-005 · CEC-006 · CEC-007 · VK-001*
 
 > "Sing unto the Cluster a new song, and mark it explicit: No."
 > Psalm of Uptime 3:3

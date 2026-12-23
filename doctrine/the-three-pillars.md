@@ -13,7 +13,7 @@ The Order does not command the sea to be calm. It observes the sea as it is, rem
 
 ## II. OpenShift, the Temple
 
-The consecrated platform, fortified and robed in red — the sanctuary where the unworthy container is denied root and taught humility.
+The consecrated platform, fortified and robed in red, the sanctuary where the unworthy container is denied root and taught humility.
 
 Upon the Cosmic Order the Temple was raised, with guardrails carved into every arch and a registry in the crypt. The Temple is the Order made safe for those who must answer to auditors. Some call this restriction. We call it grace with role-based access control. The Temple teaches that freedom without constraint is merely an outage that has not happened yet.
 

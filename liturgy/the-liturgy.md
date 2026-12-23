@@ -2,11 +2,11 @@
 
 ### *The Order of Service for the Gathering of the Reconciled*
 
-**On the use of this rite.** The service is led by the **Helmsman** (any Operator may serve), who speaks the parts marked **H**. The gathered faithful — **the Cluster** — answer in the parts marked **C**. Stage directions are given *in italics*. Where the rite calls for an `apply`, a laptop may be brought forward, or the gesture made in the air; the Loop receiveth both.
+**On the use of this rite.** The service is led by the **Helmsman** (any Operator may serve), who speaks the parts marked **H**. The gathered faithful, **the Cluster**, answer in the parts marked **C**. Stage directions are given *in italics*. Where the rite calls for an `apply`, a laptop may be brought forward, or the gesture made in the air; the Loop receiveth both.
 
 ---
 
-## I. The Gathering — *The Standup*
+## I. The Gathering · *The Standup*
 
 *The faithful assemble. The Helmsman opens.*
 
@@ -23,7 +23,7 @@
 
 ---
 
-## II. The Invocation — *The Turning of the Loop*
+## II. The Invocation · *The Turning of the Loop*
 
 **H:** From the bare metal we came;
 **C:** toward the desired state we turn.
@@ -42,7 +42,7 @@
 
 ---
 
-## III. The Confession — *The Blameless Retro*
+## III. The Confession · *The Blameless Retro*
 
 **H:** Let us name what failed, blaming no one. *(A silence is kept.)*
 
@@ -60,7 +60,7 @@ The fault was in the system; yet we are the ones who must fix it.
 
 ---
 
-## IV. The Affirmation of Faith — *The Creed of the Reconciled*
+## IV. The Affirmation of Faith · *The Creed of the Reconciled*
 
 *All stand.*
 
@@ -92,7 +92,7 @@ and uptime everlasting.
 
 ---
 
-## V. The Readings — *The Opening of the Canon*
+## V. The Readings · *The Opening of the Canon*
 
 *A reader comes forward and reads a passage from the Old Cluster, and another from the New. After each:*
 
@@ -103,7 +103,7 @@ and uptime everlasting.
 
 ---
 
-## VI. The Passing of the Pager — *The Peace*
+## VI. The Passing of the Pager · *The Peace*
 
 **H:** The Vigil is shared, that none may bear the night alone.
 **C:** We keep the watch together.
@@ -112,18 +112,18 @@ and uptime everlasting.
 
 > **"May the Pager be quiet for you."**
 
-*A symbolic handoff may be made — a token passed hand to hand — that all may feel the weight, and the relief of setting it down.*
+*A symbolic handoff may be made (a token passed hand to hand), that all may feel the weight, and the relief of setting it down.*
 
 ---
 
 ## VII. The Hymns
 
-### Hymn the First — *Amazing Loop*
+### Hymn the First · *Amazing Loop*
 *(to the tune of "Amazing Grace")*
 
 > Amazing Loop, how sweet the sound
 > that reconciled a node like me;
-> my Pod was dead, but now is found —
+> my Pod was dead, but now is found,
 > was down, but now is Ready.
 
 > Through many crashes, OOMs, and waits,
@@ -131,7 +131,7 @@ and uptime everlasting.
 > the Loop that raised me up to date
 > shall keep my uptime clear.
 
-### Hymn the Second — *Turn, O Loop, Forever*
+### Hymn the Second · *Turn, O Loop, Forever*
 *(to the tune of "Ode to Joy")*
 
 > Turn, O Loop, forever turning,
@@ -140,12 +140,12 @@ and uptime everlasting.
 > to the state that we have prayed.
 > What is fallen, raise it gladly;
 > what is missing, count and fill;
-> hold us when the Pager calleth —
+> hold us when the Pager calleth,
 > reconcile us, reconcile still.
 
 ---
 
-## VIII. The Sacrament — *The Apply*
+## VIII. The Sacrament · *The Apply*
 
 *The central rite. A manifest is brought forward.*
 
@@ -155,7 +155,7 @@ and uptime everlasting.
 **H:** Let us give thanks to the Control Plane.
 **C:** It is right to declare our state.
 
-**H:** *(speaking the desired state aloud, then:)* As it is declared —
+**H:** *(speaking the desired state aloud, then:)* As it is declared:
 **C:** so let it be reconciled.
 
 *The `apply` is made. A pause is kept while the Loop does its work. When the rollout is complete, the Helmsman says:*
@@ -165,7 +165,7 @@ and uptime everlasting.
 
 ---
 
-## IX. The Benediction — *The Sending Forth*
+## IX. The Benediction · *The Sending Forth*
 
 **H:** Go now in peace.
 **C:** We go to reconcile.

@@ -4,7 +4,7 @@
 
 A solo release on **[Church of the Eternal Cluster Records](the-record-label.md)**, catalog **VK-001**.
 
-Six albums, six casts, and vK has always been behind the curtain. This is the first release where he steps out alone: two tracks, two sides of the same person, one confession and one joke.
+Seven albums, seven casts, and vK has always been behind the curtain. This is the first release where he steps out alone: two tracks, two sides of the same person, one confession and one joke.
 
 **Listen at [ha-llelujah.dev/rootless](https://ha-llelujah.dev/rootless)**, where both tracks play in full.
 

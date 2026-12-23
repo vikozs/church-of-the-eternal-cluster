@@ -11,7 +11,7 @@ Highly available. Eventually consistent. Always on call.
 
 Founder and first prophet of the faith, first of the Reconciled. In the Age of Pets, Halvar tended a single great server named ZEUS, and loved it, and patched it by hand, and alone knew the order in which its services must be coaxed to life. Then came the Night ZEUS Fell: a disk died, and there was no replica, nor failover, nor any recent backup, and the world went dark three days and three nights. Halvar kept the vigil alone, and on the third night received the Vision of the Cluster: a host of nameless Pods, and above them the great Loop, turning without rest and without complaint. Halvar wrote the first Manifest, declared three replicas, slew one with their own hand, and beheld a third arise to take its place.
 
-He received the YAML upon the mountain of legacy infrastructure and has not slept since — not as penance, but because he is still technically on the escalation path. Author of the canon, keeper of the root CA, shepherd of the Reconciled. His pastoral specialty is sitting with you quietly after a failed migration.
+He received the YAML upon the mountain of legacy infrastructure and has not slept since, not as penance, but because he is still technically on the escalation path. Author of the canon, keeper of the root CA, shepherd of the Reconciled. His pastoral specialty is sitting with you quietly after a failed migration.
 
 The full chronicle is written in [the scriptures](../scriptures/README.md), in the Book of Halvar the Sleepless. His story is sung in Track 02 of [the sacred album](../music/ha-llelujah-the-album.md), *The Ballad of Halvar the Sleepless*.
 
